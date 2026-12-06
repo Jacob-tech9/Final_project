@@ -1,0 +1,448 @@
+﻿group_key,data_provider,country,group_identifier
+1,Repair Café International,BEL,Drogenbos
+2,Repair Café International,BEL,Hauset
+3,Repair Café International,BEL,Hechtel-Eksel
+4,Repair Café International,BEL,Izegem
+5,Repair Café International,BEL,Klein-Brabant
+6,Repair Café International,BEL,Oostende
+7,Repair Café International,BEL,Pellenberg
+8,Repair Café International,DEU,Achim
+9,Repair Café International,DEU,Bad Endorf
+10,Repair Café International,DEU,Bad Salzdetfurth
+11,Repair Café International,DEU,Bornheim-Süd
+12,Repair Café International,DEU,Graefelfing
+13,Repair Café International,DEU,Hannover Mittelfeld
+14,Repair Café International,DEU,Herrenberg
+15,Repair Café International,DEU,Jülich
+16,Repair Café International,DEU,Kirchzarten
+17,Repair Café International,DEU,Königswinter-Oberpleis
+18,Repair Café International,DEU,Lingen-Laxten
+19,Repair Café International,DEU,Oberhaching
+20,Repair Café International,DEU,Ochtrup DE
+21,Repair Café International,DEU,Paderborn
+22,Repair Café International,DEU,Postbauer-Heng
+23,Repair Café International,DEU,Rodenberg
+24,Repair Café International,DEU,Scharnebeck
+25,Repair Café International,DEU,Teltow
+26,Repair Café International,DEU,Ueberlingen
+27,Repair Café International,DEU,Zülpich
+28,Repair Café International,NLD,'tSAAM Mierlo
+29,Repair Café International,NLD,Alkmaar-De Hoef
+30,Repair Café International,NLD,Almere-Filmwijk
+31,Repair Café International,NLD,Almere-Nobelhorst
+32,Repair Café International,NLD,Alphen aan den Rijn - Kerk en Zanen
+33,Repair Café International,NLD,Amsterdam-Zuid Amstelhuis
+34,Repair Café International,NLD,Amsterdam-Zuid Buitenveldert
+35,Repair Café International,NLD,Amsterdam-Zuidoost
+36,Repair Café International,NLD,Assen
+37,Repair Café International,NLD,Beilen
+38,Repair Café International,NLD,Bergen op Zoom
+39,Repair Café International,NLD,Berghem
+40,Repair Café International,NLD,Beverwijk
+41,Repair Café International,NLD,Capelle aan den IJssel
+42,Repair Café International,NLD,Dantumadiel
+43,Repair Café International,NLD,Den Dolder
+44,Repair Café International,NLD,Den Haag
+45,Repair Café International,NLD,Deventer
+46,Repair Café International,NLD,Diepenveen
+47,Repair Café International,NLD,Dinxperlo
+48,Repair Café International,NLD,Don Bosco 's-Heerenhoek
+49,Repair Café International,NLD,Dordrecht-Sterrenburg
+50,Repair Café International,NLD,Eindhoven - Meerhoven
+51,Repair Café International,NLD,Eindhoven-Tongelre
+52,Repair Café International,NLD,Eindhoven-Woensel
+53,Repair Café International,NLD,Eindhoven-Zuid
+54,Repair Café International,NLD,Gorredijk
+55,Repair Café International,NLD,Groningen - Kids 050
+56,Repair Café International,NLD,Harderwijk
+57,Repair Café International,NLD,Hart van Oijen
+58,Repair Café International,NLD,Hellendoorn
+59,Repair Café International,NLD,Herpen
+60,Repair Café International,NLD,Houten
+61,Repair Café International,NLD,Huijbergen
+62,Repair Café International,NLD,Kapelle
+63,Repair Café International,NLD,Kreileroord
+64,Repair Café International,NLD,Krimpen aan de Lek
+65,Repair Café International,NLD,Lansingerland
+66,Repair Café International,NLD,Leiden - Ons Buiten
+67,Repair Café International,NLD,Made
+68,Repair Café International,NLD,Middelburg
+69,Repair Café International,NLD,Middelharnis
+70,Repair Café International,NLD,Moerkapelle
+71,Repair Café International,NLD,Moordrecht
+72,Repair Café International,NLD,Nieuwegein
+73,Repair Café International,NLD,Nieuwerkerk aan den IJssel
+74,Repair Café International,NLD,Nijmegen-Centrum
+75,Repair Café International,NLD,Nijmegen-Noord
+76,Repair Café International,NLD,Nijmegen-Oost
+77,Repair Café International,NLD,Nuenen
+78,Repair Café International,NLD,Oirsbeek
+79,Repair Café International,NLD,Olst
+80,Repair Café International,NLD,Ommen
+81,Repair Café International,NLD,Oosterbeek
+82,Repair Café International,NLD,Ootmarsum
+83,Repair Café International,NLD,Oss
+84,Repair Café International,NLD,Oss - Megen
+85,Repair Café International,NLD,Papendrecht
+86,Repair Café International,NLD,Renkum-Heelsum
+87,Repair Café International,NLD,Rijn in de Wijk - Vleuten De Meern
+88,Repair Café International,NLD,Rolde
+89,Repair Café International,NLD,Rotterdam-Noord
+90,Repair Café International,NLD,Rotterdam-Schiebroek
+91,Repair Café International,NLD,Santpoort-Zuid
+92,Repair Café International,NLD,Schagen
+93,Repair Café International,NLD,Schalkwijk
+94,Repair Café International,NLD,Schipluiden
+95,Repair Café International,NLD,Sevenum
+96,Repair Café International,NLD,Sint Annaparochie
+97,Repair Café International,NLD,Sittard-Geleen
+98,Repair Café International,NLD,Sprang-Capelle – Zidewinde
+99,Repair Café International,NLD,Susteren
+100,Repair Café International,NLD,Ten Boer
+101,Repair Café International,NLD,Terheijden
+102,Repair Café International,NLD,Tubbergen
+103,Repair Café International,NLD,Twello
+104,Repair Café International,NLD,Uden
+105,Repair Café International,NLD,Utrecht - Podium Oost
+106,Repair Café International,NLD,Utrecht - Wishing Well West
+107,Repair Café International,NLD,Utrecht – Leidsche Rijn-Centrum
+108,Repair Café International,NLD,Utrecht-Leidsche Rijn
+109,Repair Café International,NLD,Utrecht-Merwede
+110,Repair Café International,NLD,Utrecht-Oost
+111,Repair Café International,NLD,Utrecht-Terwijde
+112,Repair Café International,NLD,Utrecht-Zuilen
+113,Repair Café International,NLD,Vasse
+114,Repair Café International,NLD,Veenendaal
+115,Repair Café International,NLD,Vleuten - De Meern
+116,Repair Café International,NLD,Vlissingen
+117,Repair Café International,NLD,Vreeland
+118,Repair Café International,NLD,Waalwijk
+119,Repair Café International,NLD,Waspik
+120,Repair Café International,NLD,Westeinder Aalsmeer
+121,Repair Café International,NLD,Wijk bij Duurstede
+122,Repair Café International,NLD,Zeewolde
+123,Repair Café International,NLD,Zeist
+124,Repair Café International,NLD,Zevenaar
+125,Repair Café International,NLD,Zevenhuizen
+126,Repair Café International,NLD,Zierikzee-Poortambacht
+127,Repair Café International,NLD,Zoetermeer-Ambachtenwerkplaats
+128,Repair Café International,NLD,Zutphen
+129,Repair Café International,NLD,Zwolle Stadkamer
+130,Repair Café International,NLD,Zwolle-Aa-landen
+131,Repair Café International,NLD,Zwolle-Stadshagen
+132,Repair Café International,NLD,Zwolle-Zuid
+133,Repair Connects,BEL,Maakbaar Leuven
+134,Repair Connects,BEL,Repair Café Aalter
+135,Repair Connects,BEL,Repair Café Gent
+136,Repair Connects,BEL,Repair Café Mol en Balen
+137,Repair Connects,BEL,Repair Café Mooihersteld
+138,Repair Connects,BEL,Repair Café Waregem
+139,Repair Connects,BEL,Repair Café Zuidrand
+140,Repair Connects,NLD,Foenix Repair Café Apeldoorn
+141,The Restart Project,BEL,"/!\ Cloturé /!\ - Repair Café  ""La Poissonnerie"""
+142,The Restart Project,BEL,Atelier d'auto-réparation Objetarium
+143,The Restart Project,BEL,Cronos Care Corporate Repair
+144,The Restart Project,BEL,Electrokot
+145,The Restart Project,BEL,Gents Milieufront
+146,The Restart Project,BEL,KBC Corporate Repair
+147,The Restart Project,BEL,KU Leuven Green office Repair Cafe
+148,The Restart Project,BEL,La Ferme Rose - Repair Café
+149,The Restart Project,BEL,Maakbaar Leuven
+150,The Restart Project,BEL,RC Jette
+151,The Restart Project,BEL,Redu Repair Café
+152,The Restart Project,BEL,Repair Cafe Charleroi LOV
+153,The Restart Project,BEL,Repair Cafe Ecaussinnes
+154,The Restart Project,BEL,Repair Cafe Incourt
+155,The Restart Project,BEL,Repair Cafe Montigny-Le-Tilleul
+156,The Restart Project,BEL,Repair Cafe Rumes
+157,The Restart Project,BEL,Repair Café - Re-Cycle Jodoigne
+158,The Restart Project,BEL,Repair Café 100% Audio Make it Sound
+159,The Restart Project,BEL,Repair Café 5170
+160,The Restart Project,BEL,Repair Café Actiris
+161,The Restart Project,BEL,Repair Café Amay
+162,The Restart Project,BEL,Repair Café Anderlecht
+163,The Restart Project,BEL,Repair Café Ans
+164,The Restart Project,BEL,Repair Café Arlon
+165,The Restart Project,BEL,Repair Café Athénée Leonardo Da Vinci
+166,The Restart Project,BEL,Repair Café Attert
+167,The Restart Project,BEL,Repair Café Au Pied du Mont
+168,The Restart Project,BEL,Repair Café Aubange (Aix-sur-Cloie)
+169,The Restart Project,BEL,Repair Café Barmacie
+170,The Restart Project,BEL,Repair Café Barvaux - Durbuy
+171,The Restart Project,BEL,Repair Café Berchem Digital
+172,The Restart Project,BEL,Repair Café Berchem Sainte-Agathe
+173,The Restart Project,BEL,Repair Café Bertogne Sainte-Ode Tenneville - itinérant
+174,The Restart Project,BEL,Repair Café Bertrix
+175,The Restart Project,BEL,Repair Café Blégny
+176,The Restart Project,BEL,Repair Café Bockstael-Laeken
+177,The Restart Project,BEL,Repair Café Bolland
+178,The Restart Project,BEL,Repair Café Bouillon
+179,The Restart Project,BEL,Repair Café Brabant
+180,The Restart Project,BEL,Repair Café Braine-L'Alleud
+181,The Restart Project,BEL,Repair Café Braine-le-Château
+182,The Restart Project,BEL,Repair Café Brugge
+183,The Restart Project,BEL,Repair Café Centre A.R.A.
+184,The Restart Project,BEL,Repair Café Chastre
+185,The Restart Project,BEL,Repair Café Chaumont-Gistoux
+186,The Restart Project,BEL,Repair Café Chimay
+187,The Restart Project,BEL,Repair Café Chiny
+188,The Restart Project,BEL,Repair Café Châtelet
+189,The Restart Project,BEL,Repair Café Circularium
+190,The Restart Project,BEL,Repair Café Comblain-au-Pont (itinérant)
+191,The Restart Project,BEL,Repair Café Crisnée
+192,The Restart Project,BEL,Repair Café Dour
+193,The Restart Project,BEL,Repair Café Droixhe
+194,The Restart Project,BEL,Repair Café Ellezelles
+195,The Restart Project,BEL,Repair Café Enghien
+196,The Restart Project,BEL,Repair Café Erquelinnes
+197,The Restart Project,BEL,Repair Café Etterbeek
+198,The Restart Project,BEL,Repair Café Evere
+199,The Restart Project,BEL,Repair Café Fauvillers - Martelange itinérant
+200,The Restart Project,BEL,Repair Café Flawinne
+201,The Restart Project,BEL,Repair Café Florennes
+202,The Restart Project,BEL,Repair Café Florenville
+203,The Restart Project,BEL,Repair Café Flémalle
+204,The Restart Project,BEL,Repair Café Frameries
+205,The Restart Project,BEL,Repair Café Ganshoren
+206,The Restart Project,BEL,Repair Café Gembloux
+207,The Restart Project,BEL,Repair Café Gouvy
+208,The Restart Project,BEL,Repair Café Grez-Doiceau
+209,The Restart Project,BEL,Repair Café Habay
+210,The Restart Project,BEL,Repair Café Harelbeke
+211,The Restart Project,BEL,Repair Café Hastière
+212,The Restart Project,BEL,Repair Café Haute Meuse - Dinant
+213,The Restart Project,BEL,Repair Café Haute Sambre
+214,The Restart Project,BEL,Repair Café Helmo
+215,The Restart Project,BEL,Repair Café Herbeumont
+216,The Restart Project,BEL,Repair Café Hotton
+217,The Restart Project,BEL,Repair Café Houffalize
+218,The Restart Project,BEL,Repair Café Houyet
+219,The Restart Project,BEL,Repair Café Huy Rive Gauche
+220,The Restart Project,BEL,Repair Café Ixelles
+221,The Restart Project,BEL,Repair Café Jamiolle
+222,The Restart Project,BEL,Repair Café KVS Café
+223,The Restart Project,BEL,Repair Café La Bruyère
+224,The Restart Project,BEL,Repair Café La Louvière
+225,The Restart Project,BEL,Repair Café La Recyclerie Sociale
+226,The Restart Project,BEL,Repair Café La Tricoterie
+227,The Restart Project,BEL,Repair Café Les Bons Villers - Rêves
+228,The Restart Project,BEL,Repair Café Leuze
+229,The Restart Project,BEL,Repair Café Libramont
+230,The Restart Project,BEL,Repair Café Limbourg
+231,The Restart Project,BEL,Repair Café Liège itinérant
+232,The Restart Project,BEL,Repair Café Léglise
+233,The Restart Project,BEL,Repair Café Manhay
+234,The Restart Project,BEL,Repair Café Maransart
+235,The Restart Project,BEL,Repair Café Marchienne-au-Pont
+236,The Restart Project,BEL,Repair Café Messancy
+237,The Restart Project,BEL,Repair Café Mobile
+238,The Restart Project,BEL,Repair Café Molenbaix
+239,The Restart Project,BEL,Repair Café Mons
+240,The Restart Project,BEL,Repair Café Mont-Saint-Guibert
+241,The Restart Project,BEL,Repair Café Médiathèque WHalll
+242,The Restart Project,BEL,Repair Café Namur Confluence
+243,The Restart Project,BEL,Repair Café Neufchâteau
+244,The Restart Project,BEL,Repair Café Nijlen
+245,The Restart Project,BEL,Repair Café Nismes
+246,The Restart Project,BEL,Repair Café Ohey
+247,The Restart Project,BEL,Repair Café Onhaye
+248,The Restart Project,BEL,Repair Café Oostende
+249,The Restart Project,BEL,Repair Café Orp Le Grand
+250,The Restart Project,BEL,Repair Café Paliseul
+251,The Restart Project,BEL,Repair Café Pellenberg - BE
+252,The Restart Project,BEL,Repair Café Plombières
+253,The Restart Project,BEL,Repair Café Point de Repair
+254,The Restart Project,BEL,Repair Café Rhode
+255,The Restart Project,BEL,Repair Café Rochefort - Maison citoyenne
+256,The Restart Project,BEL,Repair Café Roeselare
+257,The Restart Project,BEL,Repair Café STIB/MIVB @ Molenwest
+258,The Restart Project,BEL,Repair Café Saint-Gilles
+259,The Restart Project,BEL,Repair Café Saint-Hubert
+260,The Restart Project,BEL,Repair Café Saint-Nicolas
+261,The Restart Project,BEL,Repair Café Sainte-Marguerite
+262,The Restart Project,BEL,Repair Café Schaerbeek
+263,The Restart Project,BEL,Repair Café Seneffe
+264,The Restart Project,BEL,Repair Café Sprimont (itinérant)
+265,The Restart Project,BEL,Repair Café Tellin
+266,The Restart Project,BEL,Repair Café Thimister-Clermont
+267,The Restart Project,BEL,Repair Café Twist Walhain-St-Paul
+268,The Restart Project,BEL,Repair Café ULB
+269,The Restart Project,BEL,Repair Café Vaux-sur-Sûre
+270,The Restart Project,BEL,Repair Café Verlaine
+271,The Restart Project,BEL,Repair Café Vielsalm
+272,The Restart Project,BEL,Repair Café Visé & environs
+273,The Restart Project,BEL,Repair Café Vresse-sur-Semois
+274,The Restart Project,BEL,Repair Café Watermael-Boitsfort
+275,The Restart Project,BEL,Repair Café Welkenraedt
+276,The Restart Project,BEL,Repair Café Woluwé-Saint-Pierre – Chant d’Oiseau – Quartier Durable
+277,The Restart Project,BEL,Repair Café Wépion
+278,The Restart Project,BEL,Repair Café d'Awans
+279,The Restart Project,BEL,Repair Café de Braives-Burdinne - La Traversine
+280,The Restart Project,BEL,Repair Café de CooL ASBL
+281,The Restart Project,BEL,Repair Café de Forest - Vorst
+282,The Restart Project,BEL,Repair Café de Grâce-Hollogne
+283,The Restart Project,BEL,Repair Café de Héron
+284,The Restart Project,BEL,Repair Café de Jambes
+285,The Restart Project,BEL,Repair Café de Lincent
+286,The Restart Project,BEL,Repair Café de Marche
+287,The Restart Project,BEL,Repair Café de Marchin
+288,The Restart Project,BEL,Repair Café de Nivelles
+289,The Restart Project,BEL,Repair Café de Pecq
+290,The Restart Project,BEL,Repair Café de Perwez
+291,The Restart Project,BEL,Repair Café de Pont-à-Celles
+292,The Restart Project,BEL,Repair Café de Péronnes
+293,The Restart Project,BEL,Repair Café de Rebecq
+294,The Restart Project,BEL,Repair Café de Saint-Léger
+295,The Restart Project,BEL,Repair Café de Sivry-Rance
+296,The Restart Project,BEL,Repair Café de Soignies
+297,The Restart Project,BEL,Repair Café de Tournai
+298,The Restart Project,BEL,Repair Café de Wanze
+299,The Restart Project,BEL,Repair Café de Wavre
+300,The Restart Project,BEL,Repair Café de l'ECAM
+301,The Restart Project,BEL,Repair Café de l'ISIB
+302,The Restart Project,BEL,Repair Café des Marolles - Troc & Brol
+303,The Restart Project,BEL,Repair Café d’Annevoie
+304,The Restart Project,BEL,Repair Lab
+305,The Restart Project,BEL,Repair Together
+306,The Restart Project,BEL,Repair café Uliege
+307,The Restart Project,BEL,Repair&Co
+308,The Restart Project,BEL,Student Repair Café
+309,The Restart Project,BEL,UAntwerpen Green Office Repair Café
+310,The Restart Project,DEU,Repair Café Knacks
+311,The Restart Project,DEU,Repair Café Mainz
+312,The Restart Project,DEU,Reparaturcafé Freiberg
+313,The Restart Project,NLD,Repair Café Wijkpaleis
+314,anstiftung,DEU,100622
+315,anstiftung,DEU,100900
+316,anstiftung,DEU,103505
+317,anstiftung,DEU,103629
+318,anstiftung,DEU,10534
+319,anstiftung,DEU,107812
+320,anstiftung,DEU,112509
+321,anstiftung,DEU,12064
+322,anstiftung,DEU,13818
+323,anstiftung,DEU,14051
+324,anstiftung,DEU,15429
+325,anstiftung,DEU,16122
+326,anstiftung,DEU,17503
+327,anstiftung,DEU,18376
+328,anstiftung,DEU,18447
+329,anstiftung,DEU,18995
+330,anstiftung,DEU,19502
+331,anstiftung,DEU,19913
+332,anstiftung,DEU,19956
+333,anstiftung,DEU,22490
+334,anstiftung,DEU,24438
+335,anstiftung,DEU,24527
+336,anstiftung,DEU,24531
+337,anstiftung,DEU,24539
+338,anstiftung,DEU,24544
+339,anstiftung,DEU,24549
+340,anstiftung,DEU,24554
+341,anstiftung,DEU,24559
+342,anstiftung,DEU,25276
+343,anstiftung,DEU,2548
+344,anstiftung,DEU,2601
+345,anstiftung,DEU,2711
+346,anstiftung,DEU,27482
+347,anstiftung,DEU,2843
+348,anstiftung,DEU,28604
+349,anstiftung,DEU,29745
+350,anstiftung,DEU,2975
+351,anstiftung,DEU,30152
+352,anstiftung,DEU,32564
+353,anstiftung,DEU,33050
+354,anstiftung,DEU,3344
+355,anstiftung,DEU,33500
+356,anstiftung,DEU,33589
+357,anstiftung,DEU,3366
+358,anstiftung,DEU,3385
+359,anstiftung,DEU,3389
+360,anstiftung,DEU,35862
+361,anstiftung,DEU,37389
+362,anstiftung,DEU,3758
+363,anstiftung,DEU,38104
+364,anstiftung,DEU,38117
+365,anstiftung,DEU,39594
+366,anstiftung,DEU,39598
+367,anstiftung,DEU,40650
+368,anstiftung,DEU,42086
+369,anstiftung,DEU,42327
+370,anstiftung,DEU,43011
+371,anstiftung,DEU,43115
+372,anstiftung,DEU,43116
+373,anstiftung,DEU,43332
+374,anstiftung,DEU,43490
+375,anstiftung,DEU,44641
+376,anstiftung,DEU,45065
+377,anstiftung,DEU,45153
+378,anstiftung,DEU,45628
+379,anstiftung,DEU,4571
+380,anstiftung,DEU,4758
+381,anstiftung,DEU,4763
+382,anstiftung,DEU,48759
+383,anstiftung,DEU,5073
+384,anstiftung,DEU,51473
+385,anstiftung,DEU,52082
+386,anstiftung,DEU,52341
+387,anstiftung,DEU,52737
+388,anstiftung,DEU,53401
+389,anstiftung,DEU,53649
+390,anstiftung,DEU,54146
+391,anstiftung,DEU,5457
+392,anstiftung,DEU,55020
+393,anstiftung,DEU,5595
+394,anstiftung,DEU,56259
+395,anstiftung,DEU,56595
+396,anstiftung,DEU,56741
+397,anstiftung,DEU,59211
+398,anstiftung,DEU,5940
+399,anstiftung,DEU,60871
+400,anstiftung,DEU,6318
+401,anstiftung,DEU,6356
+402,anstiftung,DEU,6388
+403,anstiftung,DEU,65425
+404,anstiftung,DEU,6544
+405,anstiftung,DEU,6624
+406,anstiftung,DEU,6865
+407,anstiftung,DEU,68741
+408,anstiftung,DEU,6876
+409,anstiftung,DEU,71116
+410,anstiftung,DEU,71689
+411,anstiftung,DEU,72630
+412,anstiftung,DEU,73301
+413,anstiftung,DEU,75442
+414,anstiftung,DEU,76289
+415,anstiftung,DEU,76501
+416,anstiftung,DEU,76520
+417,anstiftung,DEU,76936
+418,anstiftung,DEU,77526
+419,anstiftung,DEU,77582
+420,anstiftung,DEU,77956
+421,anstiftung,DEU,78627
+422,anstiftung,DEU,79275
+423,anstiftung,DEU,80270
+424,anstiftung,DEU,80515
+425,anstiftung,DEU,80968
+426,anstiftung,DEU,81752
+427,anstiftung,DEU,81765
+428,anstiftung,DEU,82225
+429,anstiftung,DEU,83806
+430,anstiftung,DEU,85574
+431,anstiftung,DEU,85626
+432,anstiftung,DEU,86015
+433,anstiftung,DEU,86178
+434,anstiftung,DEU,86544
+435,anstiftung,DEU,89268
+436,anstiftung,DEU,89721
+437,anstiftung,DEU,90210
+438,anstiftung,DEU,90425
+439,anstiftung,DEU,90580
+440,anstiftung,DEU,91216
+441,anstiftung,DEU,91677
+442,anstiftung,DEU,91791
+443,anstiftung,DEU,91841
+444,anstiftung,DEU,92851
+445,anstiftung,DEU,93858
+446,anstiftung,DEU,94193
+447,anstiftung,DEU,97534

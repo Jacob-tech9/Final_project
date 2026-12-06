@@ -1,0 +1,47 @@
+﻿category_key,item_type,product_category_id,product_category
+1,Electrical,1,Aircon/dehumidifier
+2,Electrical,10,Handheld entertainment device
+3,Electrical,11,Headphones
+4,Electrical,12,Hi-Fi integrated
+5,Electrical,13,Hi-Fi separates
+6,Electrical,14,Kettle
+7,Electrical,15,Lamp
+8,Electrical,16,Laptop
+9,Electrical,17,Large home electrical
+10,Electrical,18,Misc
+11,Electrical,19,Mobile
+12,Electrical,2,Battery/charger/adapter
+13,Electrical,20,Musical instrument
+14,Electrical,21,Paper shredder
+15,Electrical,22,PC accessory
+16,Electrical,23,Portable radio
+17,Electrical,24,Power tool
+18,Electrical,25,Printer/scanner
+19,Electrical,26,Projector
+20,Electrical,27,Sewing machine
+21,Electrical,28,Small home electrical
+22,Electrical,29,Small kitchen item
+23,Electrical,3,Decorative or safety lights
+24,Electrical,30,Tablet
+25,Electrical,31,Toaster
+26,Electrical,32,Toy
+27,Electrical,33,TV and gaming-related accessories
+28,Electrical,34,Vacuum
+29,Electrical,35,Watch/clock
+30,Electrical,36,Coffee maker
+31,Electrical,37,Food processor
+32,Electrical,38,Games console
+33,Electrical,39,Hair dryer
+34,Electrical,4,Desktop computer
+35,Electrical,40,Iron
+36,Electrical,5,Digital compact camera
+37,Electrical,6,DSLR/video camera
+38,Electrical,7,Fan
+39,Electrical,8,Flat screen
+40,Electrical,9,Hair & beauty item
+41,Non-electrical,0,Unpowered - Bicycle
+42,Non-electrical,0,Unpowered - Furniture
+43,Non-electrical,0,Unpowered - Household
+44,Non-electrical,0,Unpowered - Jewellery
+45,Non-electrical,0,Unpowered - Other
+46,Non-electrical,0,Unpowered - Textile
